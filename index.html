@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <title>Frontend Mentor | Results summary component</title>
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+    .container{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background: hsl(221, 100%, 96%);
+    }
+    .wrapper{
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .box-one{
+      background: hsla(256, 72%, 46%, 1);
+      height: 280px;
+      width: 200px;
+      padding: 20px 10px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      border-radius: 10px;
+      color: white;
+    }
+    .box-one span{
+      margin-bottom: 10px;
+    }
+    .box-one .box{
+      background: hsl(252, 97%, 58%);
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      line-height: 1;
+      flex-direction: column;
+      width: 100px;
+      height: 100px;
+      margin-bottom: 10px;
+    }
+    .box-one p{
+      width: 90%;
+      text-align: center;
+      font-size: 13px;
+    }
+    section.box-two{
+      background: white;
+      height: 280px;
+      width: 200px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      border-radius: 10px;
+      line-height: 1.7;
+    }
+    .inner-box{
+      margin-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 5px;
+    }
+    .inner-box .flex{
+      display: flex;
+      font-size: 12px;
+      color: hsl(224, 30%, 27%);
+    }
+    .inner-box .flex span{
+      color: gray;
+    }
+    .inner-box .flex p{
+      color: hsl(0, 100%, 67%);
+    }
+    .wrapper button{
+      margin-top: 20px;
+      width: 160px;
+      padding:7px 0;
+      border-radius: 20px;
+      border: none;
+      outline: none;
+      background: hsl(224, 30%, 27%);
+      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      color: white;
+    }
+    .wrapper button:active, .wrapper button:hover{
+      background-color: hsl(252, 100%, 67%);
+    }
+    .btn{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    @media(max-width:450px){
+      .wrapper{
+        flex-direction: column;
+        gap: 10px;
+      }
+    }
+    .attribution {
+      font-size: 13px;
+       text-align: center;
+       }
+    .attribution a {
+      color: hsl(228, 45%, 44%); 
+    }
+  </style>
+</head>
+<body>
+    
+  <div class="container">
+    <div class="wrapper">
+      <section class="box-one">
+         <span>Your Result</span>
+          <div class="box">
+            <h1>76</h1>
+            <pre>of 100</pre>
+          </div>
+          <h3>Great</h3>
+          <p>You scored higher than 65% of the people who have taken these tests.</p>
+      </section>
+      <section class="box-two">
+           <h3 style="color: hsl(224, 30%, 27%);">Summary</h3>
+           <div class="box-two">
+            <div style="background: rgba(248, 227, 230, 0.945); border-radius: 5px; padding:5px;" class="inner-box">
+              <div class="flex">
+                <img src="icon-reaction.svg" alt="">
+                <p>Reaction</p>
+              </div>
+              <div class="flex">
+              80 /<span>100</span>
+              </div>
+            </div>
+              <div class="box-two">
+            <div style="background: hsl(39, 91%, 87%); border-radius: 5px; padding:5px;" class="inner-box">
+              <div class="flex">
+                <img src="icon-reaction.svg" alt="">
+                <p style="color: hsl(39, 100%, 56%);">Memory</p>
+              </div>
+              <div class="flex">
+              92/<span>100</span>
+              </div>
+            </div>
+              <div class="box-two">
+            <div style="background: hsl(166, 51%, 92%); border-radius: 5px; padding:5px;" class="inner-box">
+              <div class="flex">
+                <img src="icon-reaction.svg" alt="">
+                <p>Verbal</p>
+              </div>
+              <div class="flex">
+              61 /<span>100</span>
+              </div>
+            </div>
+             <div style="background: hsl(242, 78%, 88%); border-radius: 5px; padding:5px;" class="inner-box">
+              <div class="flex">
+                <img src="icon-reaction.svg" alt="">
+                <p>Visual</p>
+              </div>
+              <div class="flex">
+              72 /<span>100</span>
+              </div>
+            </div>
+           </div>
+           <div class="btn">
+           <button>Continue</button>
+           </div>
+      </section>
+    </div>
+  </div>
+
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Dev Emma</a>.
+  </div>
+</body>
+</html>
